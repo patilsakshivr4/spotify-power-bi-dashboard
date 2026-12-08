@@ -15,4 +15,5 @@ Power BI, Data Visualization, KPI Reporting
 <img width="1209" height="803" alt="Screenshot 2026-12-03 154943" src="https://github.com/user-attachments/assets/4f6c010b-2efb-4c90-bf3b-186568d98513" />
 <img width="1206" height="806" alt="Screenshot 2026-12-03 155053" src="https://github.com/user-attachments/assets/30e244f7-1cb9-4d4f-b9e3-e4651b1dcbc8" />
 
-
+## Files
+- `Spotify_Data_Analysis.pbix`: the 3-page Power BI dashboard (open with Power BI Desktop)
